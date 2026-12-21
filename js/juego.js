@@ -46,7 +46,7 @@ if ($(".inicio")) {
 const NIDO = {Finalizado: "flor", Abierto: "capullo", Inactivo: "brote"};
 const ESTADOS = [["Finalizado", "con pichón: finalizadas"], ["Abierto", "con huevo: abiertas"], ["Inactivo", "vacíos: inactivas"]];
 const quien = id => MIEMBROS.find(m => m.id === id);
-const caras = a => `<div class="caras">${a.con.map(id => { const m = quien(id); return `<img src="img/${id}_4.webp" alt="${esc(m.nombre)}" title="${esc(m.nombre)}" style="--c:${m.color}">`; }).join("")}${a.otros ? `<span class="meta">con ${esc(a.otros.join(", "))}</span>` : ""}</div>`;
+const caras = a => `<div class="caras">${a.con.map(id => { const m = quien(id); return `<img src="img/cara_${id}.webp" alt="${esc(m.nombre)}" title="${esc(m.nombre)}" style="--c:${m.color}">`; }).join("")}${a.otros ? `<span class="meta">con ${esc(a.otros.join(", "))}</span>` : ""}</div>`;
 const enlace = (a, cls = "") => a.tema ? `<a class="${cls}" href="${FORO + esc(a.tema)}" target="_blank" rel="noopener">Leer en el foro</a>` : "";
 const nidito = a => `<i class="p ${NIDO[a.estado]}" title="${esc(a.estado)}"></i>`;
 
@@ -58,7 +58,7 @@ if ($("#nido")) {
   let d = 0;
   $("#nido").innerHTML = ESTADOS.filter(([e]) => n(e)).map(([e, t]) => { const avs = AVENTURAS.filter(a => a.estado === e); const h = `<div class="cantero"><h3><b>${avs.length}</b>${t}</h3><div class="surco">${avs.map(a => `<i class="p ${NIDO[e]}" style="--i:${d++}" title="${esc(a.nombre)}"></i>`).join("")}</div></div>`; return h; }).join("");
   $("#llover").addEventListener("click", () => { const h = $("#nido"); h.classList.remove("regando"); void h.offsetWidth; h.classList.add("regando"); });
-  $("#socios").innerHTML = MIEMBROS.map(m => `<a href="jugadora.html#${m.id}" style="--c:${m.color}"><img src="img/${m.id}_4.webp" alt=""><span>${esc(m.corto || m.nombre.split(" ")[0])}</span></a>`).join("");
+  $("#socios").innerHTML = MIEMBROS.map(m => `<a href="jugadora.html#${m.id}" style="--c:${m.color}"><img src="img/cara_${m.id}.webp" alt=""><span>${esc(m.corto || m.nombre.split(" ")[0])}</span></a>`).join("");
   const caja = $("#frase"); let i = 0, reloj = 0;
   const escribe = () => {
     const txt = DIALOGO[i]; let k = 0; clearInterval(reloj);
@@ -138,7 +138,7 @@ if (document.querySelector("#mapa")) {
     const {a, p} = f, c = p ? p.color : "#C98FA8";
     sel = nom;
     document.querySelectorAll(".pin[data-av]").forEach(b => b.setAttribute("aria-pressed", b.dataset.av === nom));
-    $("#ficha-mapa").innerHTML = `<div class="quien" style="--c:${c}">${p ? `<img src="img/${p.id}_4.webp" alt="">` : `<img src="img/pin_estrella.webp" alt="" style="object-fit:contain;box-shadow:none">`}<div><p class="meta">${esc(a.con.map(id => (x => x.corto || x.nombre.split(" ")[0])(MIEMBROS.find(m => m.id === id))).join(", "))}</p><h2>${esc(a.nombre)} <span class="estado">${esc(a.estado)}</span></h2></div></div>
+    $("#ficha-mapa").innerHTML = `<div class="quien" style="--c:${c}">${p ? `<img src="img/cara_${p.id}.webp" alt="">` : `<img src="img/pin_estrella.webp" alt="" style="object-fit:contain;box-shadow:none">`}<div><p class="meta">${esc(a.con.map(id => (x => x.corto || x.nombre.split(" ")[0])(MIEMBROS.find(m => m.id === id))).join(", "))}</p><h2>${esc(a.nombre)} <span class="estado">${esc(a.estado)}</span></h2></div></div>
       <p class="lugar"><img src="img/${lugar ? "pin_bandera" : "cofre"}.webp" alt="">${lugar ? esc(lugar) : "Todavía sin pin en el mapa"}</p>
       <p class="meta">${esc(a.tipo)}, ${esc(a.cuando)}</p><p>${esc(a.trama)}</p>
       ${a.tema ? `<a class="btn" style="margin-top:14px" href="${FORO + esc(a.tema)}" target="_blank" rel="noopener">Leer en el foro</a>` : ""}`;
