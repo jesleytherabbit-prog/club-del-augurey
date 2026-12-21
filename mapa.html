@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Club del Augurey, mapa de aventuras</title>
+<meta name="claude:search" content="Mapa pixel art interactivo que se agranda al tocar cada zona (mundo, Reino Unido, Escocia, Londres, Buenos Aires) con pines de las aventuras de rol por foro de una jugadora.">
+<meta name="description" content="El mapa de las aventuras del Club del Augurey.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/flor.webp">
+<link rel="stylesheet" href="css/juego.css?v=6">
+</head>
+<body class="dentro">
+<div class="hoja">
+<header class="letrero"><h1>Mapa</h1></header>
+<nav class="barra-nav" aria-label="Páginas"><a class="btn" href="index.html">Inicio</a><a class="btn" href="yo.html">Nosotros</a><a class="btn" href="jugadora.html">Miembros</a><a class="btn" href="mapa.html" aria-current=page>Mapa</a><a class="btn m" href="cronologia.html">Cronología</a></nav>
+<main>
+<section class="panel2">
+<div class="ruta"><button type="button" id="volver" class="volver" hidden><img src="img/btn_volver.webp" alt="">Volver</button><p id="ruta" aria-live="polite"></p></div>
+<div class="mapa" id="mapa"><img id="fondo" alt="" sizes="(max-width:760px) 100vw, 1000px" width="1672" height="941"><div id="pines"></div></div>
+<p class="meta pista">Tocá la lupa para acercarte y un pin para ver la aventura.</p>
+<div class="leyenda" id="ley"></div>
+</section>
+<section class="panel" id="ficha-mapa" aria-live="polite"></section>
+<section class="panel"><h2><img class="ico" src="img/cofre.webp" alt="">Cofre de aventuras sin pin</h2><p class="meta">Todavía no las ubiqué en el mapa.</p><div class="cofre" id="cofre"></div></section>
+</main>
+<footer>Hecho por Hana Park para el Club del Augurey, en <a href="https://hp-avada-kedavra.foroactivo.com">Avada Kedavra</a></footer>
+</div>
+<script src="js/datos.js?v=6"></script>
+<script src="js/juego.js?v=6"></script>
+</body>
+</html>
