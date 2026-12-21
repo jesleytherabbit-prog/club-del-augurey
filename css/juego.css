@@ -181,9 +181,9 @@ footer{text-align:center;margin-top:30px;font-size:1.35rem}footer a{color:var(--
 .caras img{width:46px;height:46px;object-fit:cover;object-position:50% 8%;background:var(--c);box-shadow:0 0 0 3px var(--c),0 0 0 6px var(--noche)}
 .caras .meta{flex-basis:100%}
 .nidos{display:flex;flex-wrap:wrap;gap:4px;margin-top:12px}.nidos .p{width:40px;height:34px;margin:0}
-.socios{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px;margin-top:18px}
+.socios{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 10px;margin-top:18px}
 .socios a{display:grid;justify-items:center;gap:10px;color:var(--tinta);text-decoration:none;font:400 1.45rem/1 var(--t);text-align:center}
-.socios img{width:100%;max-width:96px;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 8%;background:var(--c);box-shadow:0 0 0 4px var(--c),0 0 0 8px var(--noche)}
+.socios img{width:100%;max-width:110px;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 8%;background:var(--c);box-shadow:0 0 0 4px var(--c),0 0 0 8px var(--noche)}
 .socios a:hover img{translate:0 -4px}
 .linea{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:26px}
 .linea li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start;padding-top:22px;border-top:4px dotted #a9b8a2}
@@ -191,5 +191,5 @@ footer{text-align:center;margin-top:30px;font-size:1.35rem}footer a{color:var(--
 .linea .p{width:64px;height:56px;margin:0}
 .linea h3{margin:4px 0}
 .linea article>a{display:inline-block;margin-top:10px}
-@media(max-width:760px){.elige{grid-template-columns:repeat(3,minmax(0,1fr))}.linea li{grid-template-columns:44px minmax(0,1fr);gap:10px}.linea .p{width:44px;height:40px}.socios{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+@media(max-width:760px){.elige{grid-template-columns:repeat(3,minmax(0,1fr))}.linea li{grid-template-columns:44px minmax(0,1fr);gap:10px}.linea .p{width:44px;height:40px}.socios,.elige{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 6px}.socios a{flex:0 0 calc(33.3% - 6px)}.elige button{flex:0 0 calc(33.3% - 6px)}}
 #nido .p{width:76px;height:64px;margin-top:-6px}@media(max-width:760px){#nido .p{width:54px;height:46px}}

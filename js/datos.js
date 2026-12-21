@@ -27,6 +27,8 @@ const MIEMBROS = [
     linea: "Ravenclaw de séptimo, de sangre pura y criada en Francia. Encantadora cuando se lo propone y difícil de convencer con un no." },
   { id: "max", nombre: "Maximilian Jackson", corto: "Max", color: "#B23A3A", ficha: "/t37399-maximilian-jackson-lewis",
     linea: "Gryffindor de sexto, chico de campo de Bibury. Energía de sobra, una travesura bajo la manga y buen corazón." },
+  { id: "alain", nombre: "Alain D. Balsan", color: "#7A1F3D", ficha: "/t35932-balsan-alain-dionysos",
+    linea: "Heredero Balsan y Gryffindor de séptimo, de París. Seguro de sí mismo, coqueto y bueno en muchas cosas, aunque él dice que excelente en ninguna." },
   { id: "dalhee", nombre: "Dal Hee Sung", corto: "Dal Hee", color: "#E07A5F", ficha: "/t33663-dal-hee-sung",
     linea: "Ex Hufflepuff nacida en Corea. Competitiva, impaciente y friolenta: siempre lleva abrigo." }
 ];
@@ -65,13 +67,13 @@ const AVENTURAS = [
     con: ["amanda", "elizabeth", "jennifer", "coraline", "hana", "dalhee"], otros: ["Matej"],
     trama: "Matej invita a las chicas del Augurey a pasar el verano en su casa, y las ya graduadas Eli y Hana se suman para descansar y planear lo que viene." },
   { nombre: "5 O'clock tea", estado: "Abierto", tipo: "Libre", cuando: "8 de octubre de 2033", lugar: "Hogwarts",
-    con: ["coraline"], otros: ["Alain"],
+    con: ["coraline", "alain"],
     trama: "Tomando el té, Coraline invita a Alain a sumarse al club. Después se animan a explorar el pasadizo al despacho de Morgana Blair." },
   { nombre: "Mare, per terram", estado: "Abierto", tipo: "Libre", cuando: "13 de octubre de 2033", lugar: "Una playa muggle",
     con: ["hana", "max", "amanda", "coraline", "kaelen", "jennifer"],
     trama: "Kaelen, que había desaparecido después del baile, invita a todos a una playa muggle para festejar su graduación en el ejército británico e intentar hacer las paces." },
   { nombre: "Velvet Bacanal", estado: "Finalizado", tipo: "Libre", cuando: "15 de octubre de 2033", lugar: "Sala de Menesteres",
-    con: ["coraline", "max"], otros: ["Alain"],
+    con: ["coraline", "max", "alain"],
     trama: "Alain organiza la fiesta de inicio del curso 2033/34 y termina peleado con un Ravenclaw. Max y Cora intervienen." },
   { nombre: "1er partido de la liga de quidditch 2033/2034", estado: "Finalizado", tipo: "Libre", cuando: "16 de octubre de 2033", lugar: "Campo de Quidditch",
     con: ["jennifer", "coraline", "max", "amanda", "kaelen"],
@@ -86,7 +88,7 @@ const AVENTURAS = [
     con: ["max", "amanda", "jennifer", "elizabeth"], tema: "/t37947-magic-chef-acontecimiento",
     trama: "El club compite en un concurso de cocina por etapas. Jenni y Max ya tienen club de fans." },
   { nombre: "Festival de Invierno", estado: "Abierto", tipo: "Libre", cuando: "febrero de 2034", lugar: "Hogsmeade",
-    con: ["max", "elizabeth", "hana", "coraline"], otros: ["Alain"],
+    con: ["max", "elizabeth", "hana", "coraline", "alain"],
     trama: "Hogsmeade se llena de food trucks de Magic Chef para el festival de invierno, y cada uno anda con sus propios planes." },
   { nombre: "Ratas en el Laberinto", estado: "Abierto", tipo: "Misión", cuando: "24 de marzo de 2034", lugar: "Mansión Ashenhall",
     con: ["hana", "elizabeth"], tema: "/t38018-ratas-en-el-laberinto-mision",
@@ -97,7 +99,7 @@ const AVENTURAS = [
 const DIALOGO = [
   "¡Bienvenidos al Club del Augurey! Empezamos como un grupo de estudio en Hogwarts, en octubre de 2032.",
   "La primera reunión terminó en el Bosque Prohibido. Desde entonces, cada vez que nos juntamos pasa algo.",
-  "Somos nueve: algunos ya se graduaron y otros siguen en el castillo, pero el club sigue igual.",
+  "Somos diez: algunos ya se graduaron y otros siguen en el castillo, pero el club sigue igual.",
   "Más abajo está nuestro nido: cada aventura es uno. Los pichones ya terminaron, los huevos siguen abiertos."
 ];
 
