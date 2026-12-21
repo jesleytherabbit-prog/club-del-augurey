@@ -170,7 +170,7 @@ footer{text-align:center;margin-top:30px;font-size:1.35rem}footer a{color:var(--
 .cofre button img{width:18px}
 #ficha-mapa:empty{display:none}
 #ficha-mapa .quien{display:flex;align-items:center;gap:12px;margin-bottom:6px}
-#ficha-mapa .quien img{width:56px;height:56px;object-fit:cover;object-position:top;box-shadow:0 0 0 3px var(--c)}
+#ficha-mapa .quien img{width:56px;height:56px;object-fit:cover;object-position:top;background:var(--c);box-shadow:0 0 0 4px var(--noche)}
 .lugar{display:flex;gap:8px;align-items:center;margin:6px 0 10px;color:#3a5446}.lugar img{width:22px}
 @media(max-width:560px){.barra-nav{grid-template-columns:repeat(6,minmax(0,1fr))}.barra-nav a{grid-column:span 2}.barra-nav a:nth-child(n+4){grid-column:span 3}.ruta p{font-size:1.4rem}.pin b{font-size:.9rem;top:-6px;right:-8px}}
 .pin.izq span{left:0}.pin.der span{right:0}
@@ -178,12 +178,12 @@ footer{text-align:center;margin-top:30px;font-size:1.35rem}footer a{color:var(--
 /* Club del Augurey */
 .elige{grid-template-columns:repeat(5,minmax(0,1fr))}
 .caras{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
-.caras img{width:46px;height:46px;object-fit:cover;object-position:50% 0;padding-top:3px;background:var(--c);box-shadow:0 0 0 3px var(--c),0 0 0 6px var(--noche)}
+.caras img{width:46px;height:46px;object-fit:cover;object-position:50% 0;padding-top:3px;background:var(--c);box-shadow:0 0 0 4px var(--noche)}
 .caras .meta{flex-basis:100%}
 .nidos{display:flex;flex-wrap:wrap;gap:4px;margin-top:12px}.nidos .p{width:40px;height:34px;margin:0}
 .socios{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 10px;margin-top:18px}
 .socios a{display:grid;justify-items:center;gap:10px;color:var(--tinta);text-decoration:none;font:400 1.45rem/1 var(--t);text-align:center}
-.socios img{width:100%;max-width:110px;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 0;padding-top:6px;background:var(--c);box-shadow:0 0 0 4px var(--c),0 0 0 8px var(--noche)}
+.socios img{width:100%;max-width:110px;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 0;padding-top:6px;background:var(--c);box-shadow:0 0 0 5px var(--noche)}
 .socios a:hover img{filter:brightness(1.12)}
 .linea{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:26px}
 .linea li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start;padding-top:22px;border-top:4px dotted #a9b8a2}
